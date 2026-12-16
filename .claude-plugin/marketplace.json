@@ -1,0 +1,12 @@
+{
+  "name": "tuplyn",
+  "description": "Claude Code plugins for Tuplyn",
+  "owner": { "name": "Tuplyn" },
+  "plugins": [
+    {
+      "name": "tuplyn",
+      "source": "./plugins/tuplyn",
+      "category": "database"
+    }
+  ]
+}

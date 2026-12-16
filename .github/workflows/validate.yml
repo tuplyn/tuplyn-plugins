@@ -1,0 +1,30 @@
+# 퍼블릭 저장소 CI — 플러그인 매니페스트 검증과 일반 유출 검사.
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      DISABLE_AUTOUPDATER: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      # 규격이 자주 바뀌므로 CLI 버전을 고정한다(README 호환 표의 "시험한 Claude Code" 와 같이 올린다)
+      - name: Install Claude Code CLI
+        run: npm install -g @anthropic-ai/claude-code@2.1.333
+      - name: Validate marketplace
+        run: claude plugin validate . --strict
+      - name: Validate plugin
+        run: claude plugin validate ./plugins/tuplyn --strict
+      - name: Leak check
+        run: bash .github/scripts/leak-check.sh
