@@ -6,7 +6,7 @@ allowed-tools: mcp__plugin_tuplyn_tuplyn__compose_physical_name mcp__plugin_tupl
 
 # Tuplyn 설계 검사
 
-DA Studio(da-studio)는 이 프로젝트의 데이터 표준(단어·용어·도메인·공통코드)과 물리 모델(ERD)을 조회하고, 테이블 설계를 저장하지 않고 검사하며, 설계를 DA 에게 제출하는 MCP 서버다. 조회·검사 도구는 읽기 전용이다. submit_design 은 설계를 DA 에게 제출한다. 프로젝트 설정이 자동 등록이면 위반이 없을 때 제출과 함께 모델에 등록될 수 있다(get_submission_status 목록의 mode 로 미리 확인한다).
+Tuplyn 은 이 프로젝트의 데이터 표준(단어·용어·도메인·공통코드)과 물리 모델(ERD)을 조회하고, 테이블 설계를 저장하지 않고 검사하며, 설계를 DA 에게 제출하는 MCP 서버다. 조회·검사 도구는 읽기 전용이다. submit_design 은 설계를 DA 에게 제출한다. 프로젝트 설정이 자동 등록이면 위반이 없을 때 제출과 함께 모델에 등록될 수 있다(get_submission_status 목록의 mode 로 미리 확인한다).
 
 ## 규칙
 

@@ -105,7 +105,7 @@ export CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1
 | 주소 끝에 `/api/mcp` 를 빠뜨림 | `✘ Failed to connect — MCP endpoint not found at <주소>`(서버에 따라 문구가 다를 수 있다) | 주소가 `/api/mcp` 로 끝나는지 확인한다 |
 | 서버 배포·복원 중 | `failed`, 503 `MAINTENANCE` | 1분쯤 뒤 `/mcp` 에서 다시 연결한다 |
 | 요청 한도 초과 | `failed`, 429 `EXTERNAL_RATE_LIMITED` | 1분 뒤 다시 연결한다 |
-| `claude mcp add da-studio …` 로 수동 등록한 서버와 플러그인을 함께 씀 | 같은 도구가 서로 다른 접두어로 두 벌 보인다 | `claude mcp remove da-studio` 로 수동 등록을 지운다 |
+| `claude mcp add tuplyn …`(옛 이름이면 `claude mcp add da-studio …`)로 수동 등록한 서버와 플러그인을 함께 씀 | 같은 도구가 서로 다른 접두어로 두 벌 보인다 | 수동 등록을 지운다 — `claude mcp remove tuplyn`(옛 이름으로 등록했으면 `claude mcp remove da-studio`) |
 | 프로젝트 키(`X-Api-Key`)로 연결하고 싶음 | 플러그인은 지원하지 않는다 | 제출이 개인 토큰만 받으므로 플러그인은 토큰 하나만 받는다. 조회만 쓸 때는 수동 등록을 쓴다 |
 
 ## 7. 호환
